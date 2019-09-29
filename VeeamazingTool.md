@@ -1,1 +1,1 @@
-![Test](https://i.ibb.co/DK9bhLv/Veeamazing-Tool-1.png)
+![Test](https://i.ibb.co/3kYv0M8/Veeamazing-Tool-1.png)
